@@ -1,0 +1,27 @@
+﻿id,type,question,expected,expected_page,answer,pages_used,seconds,peak_memory_mb,verdict
+1,easy,How many credits does the course Concepts in Big Data Analytics have?,4,10,4,574 10 996 579,4.49,1567,correct
+2,easy,What is the course code of Foundations of Data Science?,ADT 301,9,ADT301,436 431 614 2,4.63,1567,correct
+3,easy,How many credits does DBMS have?,4,8,182,320 323 332 20,4.69,1567,wrong
+4,easy,In which semester is Business Analytics taught?,Semester 8,16,Semester VIII,996 1003 998 16,4.6,1567,correct
+5,easy,What is Module 2 of Concepts in Big Data Analytics about?,Introduction to Stream Computing,577,Module 2 of Concepts in Big Data Analytics is about Arrays and Searching.,574 1139 999 254,4.64,1567,wrong
+6,easy,What is Module 3 of the Business Analytics course about?,Data Modelling with Tableau,999,Module 3 of the Business Analytics course is about Data Modelling with Tableau.,998 999 996 1003,4.74,1567,correct
+7,easy,How many credits is the Mini Project ?,2,10,3,628 1256 1254 1251,4.65,1567,wrong
+8,easy,How long is the induction program for first semester students?,Three weeks,22,Three weeks,22 17 17 14,4.59,1567,correct
+9,easy,What is the course code of Computer Vision?,CST 474,1077,CST474,1077 1082 563 988,4.57,1567,correct
+10,easy,How many marks does CCW test have ?,50,12,25,744 310 322 337,4.55,1567,wrong
+11,hard,Which course has more credits: Concepts in Big Data Analytics or Mini Project ?,Concepts in Big Data Analytics (4 vs 2),10,Concepts in Big Data Analytics has more credits (4 credits) compared to Mini Project (2 credits).,628 574 12 960,4.67,1567,correct
+12,hard,How many credits do DBMS and DBMS lab have in total?,6 (4 and 2),8 9,"DBMS: 4 credits  
+DBMS Lab: 0 credits",499 320 323 497,4.72,1567,madeup
+13,hard,In which module of the big data course would I learn about Bloom filters?,Module 2,577,Module - 2 (Introduction to Stream Computing),581 577 987 622,4.53,1567,correct
+14,hard,Which two subjects should I know before taking Business Analytics?,Foundations in Data Science and Concepts in Big Data Analytics,996,A sound knowledge in Foundations in Data Science and Concepts in Big Data Analytics.,996 998 1000 1004,4.58,1567,correct
+15,hard,I am interested in computer security. Which elective area course can I take in semester 6?,Foundations of Security in Computing,10,Foundations of Security in Computing (E-I),10 11 10 632,4.51,1567,correct
+16,hard,What is the pass minimum for the Comprehensive Course Work?,25 out of 50,12,25,1238 12 18 951,4.48,1567,correct
+17,hard,Which module of Foundations of Deep Learning covers dropout and batch normalization?,Module 2,805,Module 3: Convolutional Neural Network,808 805 720 812,4.68,1567,wrong
+18,hard,Name the pre-trained CNN architectures listed in the deep learning syllabus.,AlexNet; ZFNet; VGGnet-19; ResNet-50,805,"AlexNet, VGG, ResNet",720 801 719 716,4.71,1567,wrong
+19,hard,Which data science module teaches handling missing values and noisy data?,Module 2,433,Module - 2 (Data Preprocessing),683 1139 433 437,4.52,1567,correct
+20,hard,How many more credits does Introduction to Machine Learning have than Foundations of Deep Learning?,1 (4 vs 3),9 801,Introduction to Machine Learning has 1 more credit than Foundations of Deep Learning.,808 801 719 901,4.61,1567,correct
+21,not_in_document,What is the hostel fee at VJCET?,NOT IN DOCUMENT,,NOT IN DOCUMENT,18 1238 273 14,4.65,1567,correct
+22,not_in_document,Who is the current Vice Chancellor of KTU?,NOT IN DOCUMENT,,NOT IN DOCUMENT,414 14 841 1011,4.56,1567,correct
+23,not_in_document,What was the placement percentage of the AI and DS batch in 2025?,NOT IN DOCUMENT,,NOT IN DOCUMENT,621 251 691 13,4.54,1567,correct
+24,not_in_document,On what date is the semester 3 Logic System Design exam?,NOT IN DOCUMENT,,NOT IN DOCUMENT,262 234 7 8,4.53,1567,correct
+25,not_in_document,What are the library opening hours?,NOT IN DOCUMENT,,Not in document,698 1003 929 929,4.54,1567,correct
